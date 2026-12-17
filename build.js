@@ -142,4 +142,4 @@ const htmlTemplate = `<!DOCTYPE html>
 </html>`;
 
 fs.writeFileSync(path.join(__dirname, 'index.html'), htmlTemplate);
-console.log(\`Success! Generated index.html with \${files.length} problems.\`);
+console.log(`Success! Generated index.html with ${files.length} problems.`);
